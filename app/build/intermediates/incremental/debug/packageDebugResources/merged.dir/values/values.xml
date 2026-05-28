@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="azul">#1976D2</color>
+    <color name="texto">#263238</color>
+    <color name="verde">#00796B</color>
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">#00796B</item>
+        <item name="colorPrimaryDark">#004D40</item>
+        <item name="colorAccent">#1976D2</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>

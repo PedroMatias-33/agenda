@@ -1,0 +1,23 @@
+R_DEF: Internal format may change without notice
+local
+color azul
+color texto
+color verde
+drawable botao
+drawable campo
+drawable fundo
+id app_bar_search
+id btSalvar
+id edCpf
+id edNome
+id edTelefone
+id lvPessoas
+id txtInfo
+id txtTitulo
+layout activity_listar_pessoas
+layout activity_main
+menu menu_contexto
+menu menu_principal
+mipmap ic_launcher
+mipmap ic_launcher_round
+style AppTheme

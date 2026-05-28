@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.example.appagenda.app-debug-24:/drawable_fundo.xml.flat",
+        "source": "com.example.appagenda.app-main-26:/drawable/fundo.xml"
+    },
+    {
+        "merged": "com.example.appagenda.app-debug-24:/menu_menu_contexto.xml.flat",
+        "source": "com.example.appagenda.app-main-26:/menu/menu_contexto.xml"
+    },
+    {
+        "merged": "com.example.appagenda.app-debug-24:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.example.appagenda.app-main-26:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.appagenda.app-debug-24:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.example.appagenda.app-main-26:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.appagenda.app-debug-24:/drawable_campo.xml.flat",
+        "source": "com.example.appagenda.app-main-26:/drawable/campo.xml"
+    },
+    {
+        "merged": "com.example.appagenda.app-debug-24:/layout_activity_listar_pessoas.xml.flat",
+        "source": "com.example.appagenda.app-main-26:/layout/activity_listar_pessoas.xml"
+    },
+    {
+        "merged": "com.example.appagenda.app-debug-24:/layout_activity_main.xml.flat",
+        "source": "com.example.appagenda.app-main-26:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.appagenda.app-debug-24:/drawable_botao.xml.flat",
+        "source": "com.example.appagenda.app-main-26:/drawable/botao.xml"
+    },
+    {
+        "merged": "com.example.appagenda.app-debug-24:/menu_menu_principal.xml.flat",
+        "source": "com.example.appagenda.app-main-26:/menu/menu_principal.xml"
+    }
+]
